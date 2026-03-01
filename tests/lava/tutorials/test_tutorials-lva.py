@@ -10,7 +10,6 @@ import sys
 import tempfile
 import typing as ty
 import unittest
-from test import support
 
 import lava
 import nbformat
@@ -219,4 +218,4 @@ class TestTutorials(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    support.run_unittest(TestTutorials)
+    unittest.main()
